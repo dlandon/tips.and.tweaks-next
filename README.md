@@ -9,6 +9,14 @@ It is designed to improve system performance, usability, and flexibility while m
 
 The Next series of this plugin is actively maintained by the original author and continues development of the project with ongoing fixes, improvements, and enhancements.
 
+## Support ongoing maintenance
+
+If you rely on this plugin, a voluntary donation helps fund the time I spend investigating bug reports, testing fixes, and keeping the plugin compatible with new Unraid releases.
+
+[**Donate via PayPal**](https://www.paypal.com/us/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EJGPC7B5CS66E)
+
+Feedback, bug reports, and success stories help guide future development. Support is appreciated and always optional.
+
 ## Installing Tips and Tweaks - Next
 
 To install manually, enter one of the URLs below in the **Enter URL** field on the Unraid Plugins page.
@@ -46,13 +54,3 @@ Versions of this software publicly released prior to **March 18, 2025** remain l
 Versions of Next released after that date are governed by the plugin-specific license included in the `LICENSE.md` file in this repository.
 
 Users may install and use this software in accordance with the terms of that license.
-
-## Support Development
-
-If this plugin has been useful to you and you'd like to support ongoing development, you can optionally make a donation:
-
-[Donate via PayPal](https://www.paypal.com/us/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=EJGPC7B5CS66E)
-
-Feedback, bug reports, and success stories are also appreciated and help guide future development.
-
-Support is appreciated, but never expected.

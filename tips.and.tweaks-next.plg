@@ -3,13 +3,13 @@
 <!ENTITY name		"tips.and.tweaks-next">
 <!ENTITY plugin		"tips.and.tweaks">
 <!ENTITY author		"dlandon">
-<!ENTITY version	"2026.11.03">
+<!ENTITY version	"2026.12.21">
 <!ENTITY launch		"Settings/TipsAndTweaks">
 <!ENTITY gitURL		"https://raw.githubusercontent.com/&author;/&name;/master">
 <!ENTITY tgzURL		"https://raw.githubusercontent.com/&author;/&name;/v&version;">
 <!ENTITY pluginURL	"&gitURL;/&name;.plg">
 <!ENTITY supportURL	"https://github.com/dlandon/&name;/discussions/">
-<!ENTITY MD5		"6bc6d64df56a91f1f183151d5005866b">
+<!ENTITY MD5		"caa188ccf5953c1cad103f9bbb3b218f">
 ]>
 
 <PLUGIN	name="&plugin;"
@@ -24,6 +24,18 @@
 <CHANGES>
 ##&name;
 ###&version;
+- Fix: Delay applying tweaks by 30 seconds when the server is started.
+- Fix: Remove obsolete CPU governor and Performance Boost schedules when switching to Unraid Managed.
+- Fix: Prevent pressing Enter in Settings input fields from inadvertently restoring defaults.
+- Add: Unraid Managed CPU power mode to allow Unraid to manage CPU power settings without interference from Tips and Tweaks.
+- Change: Default to Unraid Managed for new installations while preserving existing governor selections.
+- Improve: Disable dependent CPU power settings and scheduling controls when unavailable.
+- Improve: Display Unraid Managed in the CPU Frequency Scaling status when selected.
+- Improve: Support comma or space-separated Ethernet NIC lists.
+- Improve: Reorganize Settings into descriptive sections and group CPU governor and Performance Boost scheduling controls separately.
+- Improve: Update Help for CPU power management, scheduling, and Ethernet NIC selection.
+
+###2026.11.03
 - Fix: Validate the plugin bundle before changing installed files.
 - Fix: Report bundle extraction failures and abort installation.
 - Fix: Improve old bundle cleanup to preserve the exact current installation bundle.

@@ -4,6 +4,24 @@ The **Next** series continues development of the plugin by the original author a
 
 Development of the plugin will continue with ongoing maintenance, improvements, and enhancements.
 
+## 2026.12.21
+
+### New Features
+
+- Add **Unraid Managed** CPU power mode to allow Unraid to manage CPU power settings without interference from Tips and Tweaks.
+- Default to Unraid Managed for new installations while preserving existing governor selections.
+
+### Fixes and Improvements
+
+- Delay applying tweaks by 30 seconds at server startup.
+- Remove obsolete CPU governor and Performance Boost schedules when switching to Unraid Managed.
+- Prevent pressing Enter in Settings input fields from inadvertently restoring defaults.
+- Disable dependent CPU power settings and scheduling controls when unavailable.
+- Display Unraid Managed in the CPU Frequency Scaling status when selected.
+- Support comma or space separated Ethernet NIC lists.
+- Reorganize Settings into descriptive sections and group CPU governor and Performance Boost scheduling controls separately.
+- Update Help for CPU power management, scheduling, and Ethernet NIC selection.
+
 ## 2026.11.03
 
 ### Improvements
